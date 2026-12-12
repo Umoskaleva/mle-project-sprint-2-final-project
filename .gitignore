@@ -179,6 +179,9 @@ outputs/
 basic_auth.db
 *.pymon
 
+notebooks/
+_checkpoints
+
 
 
 
