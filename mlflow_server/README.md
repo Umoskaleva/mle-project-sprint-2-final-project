@@ -4,12 +4,16 @@
 # Клонирование и установка
 bash
 git clone git@github.com:Umoskaleva/mle-project-sprint-2-final-project.git
+
 cd mle-project-sprint-2-final-project
+
 pip install -r requirements.txt
+
 Зависимости для этапов 2–5 находятся в model_improvement/requirements.txt.
 
+
 Структура проекта
-text
+```text
 mle-project-sprint-2-final-project/
 ├── mlflow_server/
 │   ├── README.md                 # инструкция по запуску сервера
@@ -22,25 +26,34 @@ mle-project-sprint-2-final-project/
     ├── requirements.txt          # зависимости для этапов 2–5
     ├── 01_feature_engineering.py # создание и отбор признаков
     └── 02_hyperparameter_tuning.py # тюнинг с логированием в MLflow
-
+```
 
 # Запуск MLflow Tracking Server
 Запуск сервера:
 
 bash
 sh mlflow_server/01_start_server.sh
+
 Пароли и доступы берутся из .env.
 
 Переменные окружения
 bash
 export MLFLOW_LOGGING_LEVEL=DEBUG
+
 export MLFLOW_S3_ENDPOINT_URL=https://storage.yandexcloud.net
+
 export AWS_ACCESS_KEY_ID=$AWS_ACCESS_KEY_ID
+
 export AWS_SECRET_ACCESS_KEY=$AWS_SECRET_ACCESS_KEY
+
 export AWS_BUCKET_NAME=$S3_BUCKET_NAME
+
 export MLFLOW_SQLALCHEMYSTORE_POOL_SIZE=2
+
 export MLFLOW_SQLALCHEMYSTORE_MAX_OVERFLOW=1
+
 export MLFLOW_SQLALCHEMYSTORE_POOL_RECYCLE=60
+
 
 
 Необходимые переменные .env
@@ -67,6 +80,9 @@ Feature engineering — model_improvement/01_feature_engineering.py.
 
 # Примечания
 Tracking Server слушает 127.0.0.1:5001.
+
 Артефакты сохраняются в S3-совместимое хранилище Yandex Cloud.
+
 Метаданные экспериментов хранятся в PostgreSQL.
+
 Перед запуском убедитесь, что переменные окружения загружены в текущую оболочку.
