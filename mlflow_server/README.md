@@ -37,7 +37,7 @@ sh mlflow_server/01_start_server.sh
 Пароли и доступы берутся из .env.
 
 Переменные окружения
-bash
+
 export MLFLOW_LOGGING_LEVEL=DEBUG
 
 export MLFLOW_S3_ENDPOINT_URL=https://storage.yandexcloud.net
@@ -58,18 +58,24 @@ export MLFLOW_SQLALCHEMYSTORE_POOL_RECYCLE=60
 
 Необходимые переменные .env
 
-env
+DB_DESTINATION_USER=
 
-DB_DESTINATION_USER= 
-DB_DESTINATION_PASSWORD= 
-DB_DESTINATION_HOST= 
-DB_DESTINATION_PORT= 
-DB_DESTINATION_NAME= 
-CA_CERT_PATH= 
+DB_DESTINATION_PASSWORD=
 
-AWS_ACCESS_KEY_ID= 
-AWS_SECRET_ACCESS_KEY= 
-S3_BUCKET_NAME= 
+DB_DESTINATION_HOST=
+
+DB_DESTINATION_PORT=
+
+DB_DESTINATION_NAME=
+
+CA_CERT_PATH=
+
+AWS_ACCESS_KEY_ID=
+
+AWS_SECRET_ACCESS_KEY=
+
+S3_BUCKET_NAME=
+
 
 # Этапы проекта
 Baseline-модель — mlflow_server/02_baseline_solution.py.
